@@ -1,1 +1,1 @@
-# hosting PhD thesis for public access from personal website
+hosting PhD thesis for public access from personal website
